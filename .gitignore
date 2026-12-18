@@ -1,0 +1,13 @@
+# 量測資料（GUI 記錄、TCS34725 監測程式產生的 CSV）
+*.csv
+calib/data/
+
+# 本機設定（COM 埠、軟限位等，每台電腦不同）
+*.json
+
+# Python
+__pycache__/
+*.pyc
+
+# Arduino IDE / 編輯器
+.vscode/
