@@ -1,0 +1,43 @@
+{
+  "stage_port": "COM9",
+  "steps_per_mm": {
+    "X": 0.0,
+    "Y": 0.0,
+    "Z": 0.0
+  },
+  "soft_limit_enabled": true,
+  "limits": {
+    "X": [
+      null,
+      null
+    ],
+    "Y": [
+      null,
+      null
+    ],
+    "Z": [
+      null,
+      null
+    ]
+  },
+  "origin_speed": 10000,
+  "z_slow_speed": 200,
+  "jog_step": 1000,
+  "show_telemetry": false,
+  "force_port": "COM10",
+  "force_baud": 19200,
+  "force_slave": 1,
+  "force_address": 2,
+  "force_divisor": 1000.0,
+  "force_unit": "N",
+  "force_poll_ms": 10,
+  "force_invert": {
+    "X": false,
+    "Y": false,
+    "Z": false
+  },
+  "force_limit_enabled": true,
+  "force_limit": 5.0,
+  "force_retreat_steps": 200,
+  "plot_window_s": 30
+}
